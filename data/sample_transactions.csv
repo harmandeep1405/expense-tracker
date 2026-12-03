@@ -1,0 +1,19 @@
+id,type,amount,category,description,date
+1,Income,3200.00,Salary,Monthly salary October,2026-10-01
+2,Expense,1200.00,Rent,October rent,2026-10-01
+3,Expense,86.45,Food,"Groceries, weekly shop",2026-10-04
+4,Expense,45.00,Transportation,Monthly transit pass,2026-10-05
+5,Expense,62.30,Entertainment,Concert tickets,2026-10-12
+6,Expense,148.99,Shopping,Winter jacket,2026-10-18
+7,Expense,38.20,Food,Dinner with friends,2026-10-22
+8,Income,150.00,Other,Sold used textbooks,2026-10-25
+9,Income,3200.00,Salary,Monthly salary November,2026-11-01
+10,Expense,1200.00,Rent,November rent,2026-11-01
+11,Expense,92.10,Food,Groceries,2026-11-03
+12,Expense,45.00,Transportation,Monthly transit pass,2026-11-05
+13,Expense,15.99,Entertainment,Streaming subscription,2026-11-07
+14,Expense,210.50,Shopping,Laptop accessories,2026-11-14
+15,Expense,54.75,Food,Takeout and coffee,2026-11-19
+16,Expense,29.00,Other,Phone plan add-on,2026-11-21
+17,Expense,120.00,Other,Gift for a friend,2026-11-24
+18,Expense,67.80,Food,Groceries,2026-11-28
